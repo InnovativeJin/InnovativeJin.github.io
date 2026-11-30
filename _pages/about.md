@@ -32,7 +32,7 @@ profile:
   image_alt: Hyukjin Kim
 
 research:
-  headline: Research interests
+  headline: Research Interests
   # A direction, not a record — the CV's wording ("aims to"). Keep it to one sentence.
   lead: >
     My research aims to develop multimodal models that understand how agents interact with
