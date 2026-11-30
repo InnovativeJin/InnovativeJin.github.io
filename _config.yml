@@ -86,10 +86,10 @@ al_folio:
 home_nav:
   - title: Research
     anchor: research
-  - title: Projects
-    anchor: projects
   - title: Publications
     anchor: publications
+  - title: Projects
+    anchor: projects
   - title: News
     anchor: news
 navbar_fixed: true

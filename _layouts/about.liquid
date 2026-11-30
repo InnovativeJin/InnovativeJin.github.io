@@ -99,6 +99,26 @@ layout: default
     </section>
   {% endif %}
 
+  <!-- Selected publications -->
+  {% if page.selected_papers %}
+    <section class="g-tile" id="publications">
+      <div class="g-tile__inner">
+        <h2 class="g-tile__headline">Publications</h2>
+        {% if page.publications_lead %}
+          <p class="g-tile__lead">{{ page.publications_lead }}</p>
+        {% endif %}
+        <div class="g-pubs">
+          <div class="publications">
+            {% bibliography --group_by none --query @*[selected=true]* %}
+          </div>
+        </div>
+        <div class="g-tile__ctas">
+          <a class="g-btn g-btn--ghost" href="{{ '/publications/' | relative_url }}">All publications</a>
+        </div>
+      </div>
+    </section>
+  {% endif %}
+
   <!-- Projects: three fixed groups, read from projects.bib by `category` -->
   {% if page.projects %}
     <section class="g-tile g-tile--parchment" id="projects">
@@ -127,26 +147,6 @@ layout: default
               {% bibliography --file projects --group_by none --query @*[category=course] %}
             </div>
           </section>
-        </div>
-      </div>
-    </section>
-  {% endif %}
-
-  <!-- Selected publications -->
-  {% if page.selected_papers %}
-    <section class="g-tile" id="publications">
-      <div class="g-tile__inner">
-        <h2 class="g-tile__headline">Publications</h2>
-        {% if page.publications_lead %}
-          <p class="g-tile__lead">{{ page.publications_lead }}</p>
-        {% endif %}
-        <div class="g-pubs">
-          <div class="publications">
-            {% bibliography --group_by none --query @*[selected=true]* %}
-          </div>
-        </div>
-        <div class="g-tile__ctas">
-          <a class="g-btn g-btn--ghost" href="{{ '/publications/' | relative_url }}">All publications</a>
         </div>
       </div>
     </section>
