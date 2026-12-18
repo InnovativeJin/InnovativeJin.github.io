@@ -33,14 +33,18 @@ profile:
 
 research:
   headline: Research Interests
-  # A direction, not a record — the CV's wording ("aims to"). Keep it to one sentence.
+  # Mirrors the CV's Research Interests (Dec 2026): lead = direction, body = long-term goal.
   lead: >
-    My research aims to develop multimodal models that understand how agents interact with
-    objects and predict the physical consequences of their actions.
+    I aspire to investigate how multimodal models can distinguish between actions that
+    initially look similar but lead to different outcomes.
+  body: >
+    My long-term goal is to enable robots to understand the current state of nearby objects,
+    predict how their own and people's actions will change that state, and adjust their
+    actions to prevent unwanted outcomes.
   questions_intro: Two questions guide this direction.
   questions:
-    - How can multimodal models learn representations of physical scenes and human actions that generalize across environments?
-    - How can models use these representations to reason about the physical consequences of actions?
+    - How can the relative motion of people and objects reveal the likely outcome of an action?
+    - How can that prediction guide the subsequent action?
 
 # Projects: entries in _bibliography/projects.bib, grouped by their `category` field and listed top to bottom.
 # Each row shows title + institution + period; the bullet points open with the "Show details" button.
@@ -61,7 +65,8 @@ announcements:
 ---
 
 I am an M.S. candidate in the **YU–KIST cooperative graduate program**,<br>
-jointly advised by **Dr.&nbsp;Heeseung Choi** at the [Visual Intelligence Group, KIST](https://vig.kist.re.kr)<br>
+jointly advised by **Dr.&nbsp;Heeseung Choi** at the [Visual Intelligence Group, KIST](https://vig.kist.re.kr),<br>
+**Dr.&nbsp;Hyungjoo Jung** at KIST,<br>
 and **Prof.&nbsp;Bumsub Ham** at the [Computer Vision Lab, Yonsei University](https://cvlab.yonsei.ac.kr).<br>
 My research is conducted at KIST. I am applying to Ph.D. programs for Fall 2027.
 

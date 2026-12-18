@@ -9,11 +9,11 @@ last_name: Kim
 contact_note: >
   Feel free to reach out via email for research collaborations or questions.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  M.S. candidate in the YU–KIST cooperative graduate program. Research on multimodal learning for predictive physical interaction understanding — temporal action analysis, vision–language retrieval, and domain generalization.
+  M.S. candidate in the YU–KIST cooperative graduate program. Research on multimodal perception for outcome prediction and action adjustment.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: multimodal-learning, vision-language-models, temporal-action-understanding, person-reid, domain-generalization, physical-interaction
+keywords: multimodal-learning, vision-language-models, temporal-action-understanding, person-reid, domain-generalization, outcome-prediction, action-anticipation
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🔬 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
