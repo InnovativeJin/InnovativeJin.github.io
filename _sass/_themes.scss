@@ -565,6 +565,11 @@ blockquote {
   margin: var(--g-space-md) auto 0;
 }
 
+/* Research Interests: lead sentence reads as the first line of the text below it */
+#research .g-tile__lead {
+  text-align: left;
+}
+
 .g-tile__ctas {
   display: flex;
   flex-wrap: wrap;
